@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'Segoe UI','Microsoft YaHei',sans-serif">
+  <rect width="1200" height="675" fill="#f5f6f7"/>
+  <rect x="0" y="0" width="1200" height="56" fill="#ffffff"/>
+  <text x="28" y="36" font-size="22" fill="#1a1a1a" font-weight="600">离职交接 · 一键转交会员商机与待办</text>
+  <rect x="980" y="14" width="190" height="28" rx="14" fill="#eef1f8"/>
+  <text x="1075" y="33" font-size="13" fill="#5a6a85" text-anchor="middle">第二步 / 共三步</text>
+  <!-- form -->
+  <rect x="28" y="84" width="740" height="480" rx="10" fill="#ffffff" stroke="#e3e7ee"/>
+  <text x="56" y="126" font-size="15" fill="#3d4a5f" font-weight="600">离职人</text>
+  <rect x="160" y="104" width="260" height="34" rx="6" fill="#f7f8fa" stroke="#c9d1de"/>
+  <text x="176" y="126" font-size="14" fill="#1a1a1a">赵一舟（运营主管 · 示例）</text>
+  <text x="440" y="126" font-size="15" fill="#3d4a5f" font-weight="600">接收人</text>
+  <rect x="520" y="104" width="220" height="34" rx="6" fill="#f7f8fa" stroke="#c9d1de"/>
+  <text x="536" y="126" font-size="14" fill="#1a1a1a">苏芮（示例）</text>
+  <text x="56" y="186" font-size="15" fill="#3d4a5f" font-weight="600">转交范围（四项）</text>
+  <rect x="56" y="210" width="330" height="56" rx="8" fill="#f7f8fa" stroke="#c9d1de"/>
+  <rect x="72" y="228" width="20" height="20" rx="4" fill="#2f6f3f"/><text x="80" y="243" font-size="13" fill="#fff" text-anchor="middle">✓</text>
+  <text x="104" y="244" font-size="15" fill="#1a1a1a">会员关系（12 家 · 示例）</text>
+  <rect x="404" y="210" width="330" height="56" rx="8" fill="#f7f8fa" stroke="#c9d1de"/>
+  <rect x="420" y="228" width="20" height="20" rx="4" fill="#2f6f3f"/><text x="430" y="243" font-size="13" fill="#fff" text-anchor="middle">✓</text>
+  <text x="452" y="244" font-size="15" fill="#1a1a1a">进行中商机（5 条 · 示例）</text>
+  <rect x="56" y="280" width="330" height="56" rx="8" fill="#f7f8fa" stroke="#c9d1de"/>
+  <rect x="72" y="298" width="20" height="20" rx="4" fill="#2f6f3f"/><text x="82" y="313" font-size="13" fill="#fff" text-anchor="middle">✓</text>
+  <text x="104" y="314" font-size="15" fill="#1a1a1a">待办任务（23 项 · 示例）</text>
+  <rect x="404" y="280" width="330" height="56" rx="8" fill="#fff7ea" stroke="#e0b95a"/>
+  <rect x="420" y="298" width="20" height="20" rx="4" fill="#2f6f3f"/><text x="430" y="313" font-size="13" fill="#fff" text-anchor="middle">✓</text>
+  <text x="452" y="314" font-size="15" fill="#1a1a1a">在途审批（2 件 · 示例）</text>
+  <!-- in-flight approval warning -->
+  <rect x="56" y="356" width="678" height="92" rx="8" fill="#fff5f4" stroke="#e8b7b2"/>
+  <text x="76" y="386" font-size="14" fill="#b03a2e" font-weight="600">在途审批改派提示：先改派，再转交</text>
+  <text x="76" y="410" font-size="13" fill="#8a5a55">「活动预算 ¥42,000（示例）」→ 建议改派给：主管本人</text>
+  <text x="76" y="432" font-size="13" fill="#8a5a55">「报价折扣 8%（示例）」→ 建议改派给：主管本人</text>
+  <rect x="560" y="370" width="150" height="34" rx="8" fill="#5a6a85"/><text x="635" y="392" font-size="14" fill="#fff" text-anchor="middle">去改派</text>
+  <!-- validation -->
+  <text x="56" y="486" font-size="15" fill="#3d4a5f" font-weight="600">前置校验</text>
+  <text x="76" y="514" font-size="14" fill="#2f6f3f">✓ 接收人已确认接收（示例）</text>
+  <text x="380" y="514" font-size="14" fill="#2f6f3f">✓ 商机备注与跟进记录完整（示例）</text>
+  <rect x="56" y="530" width="220" height="40" rx="8" fill="#2a5db0"/>
+  <text x="166" y="556" font-size="15" fill="#fff" text-anchor="middle">执行一键转交</text>
+  <!-- receipt -->
+  <rect x="800" y="84" width="372" height="480" rx="10" fill="#ffffff" stroke="#e3e7ee"/>
+  <text x="824" y="126" font-size="15" fill="#3d4a5f" font-weight="600">转交清单回执（执行后生成）</text>
+  <text x="824" y="168" font-size="13" fill="#4a5568">· 会员关系 12 家 → 接收人 苏芮</text>
+  <text x="824" y="196" font-size="13" fill="#4a5568">· 商机 5 条（含承诺备注迁移）</text>
+  <text x="824" y="224" font-size="13" fill="#4a5568">· 待办 23 项（截止时间保留）</text>
+  <text x="824" y="252" font-size="13" fill="#4a5568">· 在途审批 2 件：改派完成后方可转交</text>
+  <rect x="824" y="286" width="324" height="70" rx="8" fill="#eef6f0"/>
+  <text x="840" y="314" font-size="13" fill="#2f6f3f">回执由主管归档，作为交接检查单第 2 项凭证</text>
+  <text x="840" y="336" font-size="13" fill="#2f6f3f">（访谈双签 ✓ 转交回执 ✓ 继承确认 ✓ 审批改派 ✓）</text>
+  <text x="824" y="400" font-size="13" fill="#8a93a3">顺序提醒：访谈（第一步）→ 转交（第二步）→</text>
+  <text x="824" y="424" font-size="13" fill="#8a93a3">企业微信离职继承（第三步）→ 账号停用</text>
+  <text x="28" y="630" font-size="13" fill="#8a93a3">线框示意图 · 全部数据为虚构示例值</text>
+</svg>

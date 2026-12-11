@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'Segoe UI','Microsoft YaHei',sans-serif">
+  <rect width="1200" height="675" fill="#f5f6f7"/>
+  <rect x="0" y="0" width="1200" height="56" fill="#ffffff"/>
+  <text x="28" y="36" font-size="22" fill="#1a1a1a" font-weight="600">员工工作台 · 审批（待办列表）</text>
+  <rect x="960" y="14" width="210" height="28" rx="14" fill="#eef1f8"/>
+  <text x="1065" y="33" font-size="13" fill="#5a6a85" text-anchor="middle">搜索：类型 / 提交人 / 编号</text>
+  <rect x="28" y="76" width="1144" height="34" rx="6" fill="#e9edf3"/>
+  <text x="48" y="98" font-size="14" fill="#3d4a5f" font-weight="600">类型</text>
+  <text x="230" y="98" font-size="14" fill="#3d4a5f" font-weight="600">标题</text>
+  <text x="560" y="98" font-size="14" fill="#3d4a5f" font-weight="600">提交人</text>
+  <text x="680" y="98" font-size="14" fill="#3d4a5f" font-weight="600">提交时间</text>
+  <text x="810" y="98" font-size="14" fill="#3d4a5f" font-weight="600">时限倒计时</text>
+  <text x="960" y="98" font-size="14" fill="#3d4a5f" font-weight="600">操作</text>
+  <!-- row 1 -->
+  <rect x="28" y="120" width="1144" height="86" rx="8" fill="#ffffff" stroke="#e3e7ee"/>
+  <rect x="44" y="142" width="120" height="30" rx="15" fill="#eef3ff"/>
+  <text x="104" y="162" font-size="14" fill="#3a5fc4" text-anchor="middle">报价折扣</text>
+  <text x="230" y="157" font-size="15" fill="#1a1a1a">会员「晨枫贸易」年度方案折扣 8%（示例）</text>
+  <text x="230" y="182" font-size="13" fill="#8a93a3">必填：报价单号 / 成本核算单 / 会员等级</text>
+  <text x="560" y="162" font-size="14" fill="#4a5568">林可（招商）</text>
+  <text x="680" y="162" font-size="14" fill="#4a5568">今日 09:12</text>
+  <rect x="806" y="142" width="96" height="30" rx="15" fill="#fff4e5"/>
+  <text x="854" y="162" font-size="13" fill="#b26b00" text-anchor="middle">剩 1h48m</text>
+  <rect x="940" y="140" width="60" height="32" rx="6" fill="#2f6f3f"/><text x="970" y="161" font-size="13" fill="#fff" text-anchor="middle">通过</text>
+  <rect x="1008" y="140" width="60" height="32" rx="6" fill="#8a4b2a"/><text x="1038" y="161" font-size="13" fill="#fff" text-anchor="middle">驳回</text>
+  <rect x="1076" y="140" width="60" height="32" rx="6" fill="#5a6a85"/><text x="1106" y="161" font-size="13" fill="#fff" text-anchor="middle">升级</text>
+  <!-- row 2 -->
+  <rect x="28" y="216" width="1144" height="86" rx="8" fill="#ffffff" stroke="#e3e7ee"/>
+  <rect x="44" y="238" width="140" height="30" rx="15" fill="#f3efff"/>
+  <text x="114" y="258" font-size="14" fill="#6a4bc4" text-anchor="middle">合同特殊条款</text>
+  <text x="230" y="253" font-size="15" fill="#1a1a1a">会员「南屿会展」入驻合同 · 付款账期条款偏差</text>
+  <text x="230" y="278" font-size="13" fill="#8a93a3">必填：条款编号 / 偏差说明 / 法务会签记录</text>
+  <text x="560" y="258" font-size="14" fill="#4a5568">赵一舟（运营）</text>
+  <text x="680" y="258" font-size="14" fill="#4a5568">今日 08:40</text>
+  <rect x="806" y="238" width="96" height="30" rx="15" fill="#eef1f8"/>
+  <text x="854" y="258" font-size="13" fill="#4a5568" text-anchor="middle">剩 3h20m</text>
+  <rect x="940" y="236" width="60" height="32" rx="6" fill="#2f6f3f"/><text x="970" y="257" font-size="13" fill="#fff" text-anchor="middle">通过</text>
+  <rect x="1008" y="236" width="60" height="32" rx="6" fill="#8a4b2a"/><text x="1038" y="257" font-size="13" fill="#fff" text-anchor="middle">驳回</text>
+  <rect x="1076" y="236" width="60" height="32" rx="6" fill="#5a6a85"/><text x="1106" y="257" font-size="13" fill="#fff" text-anchor="middle">升级</text>
+  <!-- row 3 -->
+  <rect x="28" y="312" width="1144" height="86" rx="8" fill="#ffffff" stroke="#e3e7ee"/>
+  <rect x="44" y="334" width="160" height="30" rx="15" fill="#e8f6ee"/>
+  <text x="124" y="354" font-size="14" fill="#2f6f3f" text-anchor="middle">L1 新人对外发送</text>
+  <text x="230" y="349" font-size="15" fill="#1a1a1a">新人陈晓 · 入驻邀约邮件（模板 T-07）</text>
+  <text x="230" y="374" font-size="13" fill="#8a93a3">必填：模板编号 / 收件人清单 ｜ 承诺词扫描：进行中</text>
+  <text x="560" y="354" font-size="14" fill="#4a5568">陈晓（L1 新人）</text>
+  <text x="680" y="354" font-size="14" fill="#4a5568">今日 10:05</text>
+  <rect x="806" y="334" width="96" height="30" rx="15" fill="#fff4e5"/>
+  <text x="854" y="354" font-size="13" fill="#b26b00" text-anchor="middle">剩 0h55m</text>
+  <rect x="940" y="332" width="60" height="32" rx="6" fill="#2f6f3f"/><text x="970" y="353" font-size="13" fill="#fff" text-anchor="middle">通过</text>
+  <rect x="1008" y="332" width="60" height="32" rx="6" fill="#8a4b2a"/><text x="1038" y="353" font-size="13" fill="#fff" text-anchor="middle">驳回</text>
+  <rect x="1076" y="332" width="60" height="32" rx="6" fill="#5a6a85"/><text x="1106" y="353" font-size="13" fill="#fff" text-anchor="middle">升级</text>
+  <!-- row 4 -->
+  <rect x="28" y="408" width="1144" height="86" rx="8" fill="#ffffff" stroke="#e3e7ee"/>
+  <rect x="44" y="430" width="120" height="30" rx="15" fill="#fff0ef"/>
+  <text x="104" y="450" font-size="14" fill="#b03a2e" text-anchor="middle">活动预算</text>
+  <text x="230" y="445" font-size="15" fill="#1a1a1a">「行业对接日」活动预算 ¥42,000（示例）</text>
+  <text x="230" y="470" font-size="13" fill="#8a93a3">必填：科目明细 / 场次与人数 / 预期产出</text>
+  <text x="560" y="450" font-size="14" fill="#4a5568">周然（运营）</text>
+  <text x="680" y="450" font-size="14" fill="#4a5568">昨日 16:30</text>
+  <rect x="806" y="430" width="96" height="30" rx="15" fill="#fdecea"/>
+  <text x="854" y="450" font-size="13" fill="#b03a2e" text-anchor="middle">剩 0h22m</text>
+  <rect x="940" y="428" width="60" height="32" rx="6" fill="#2f6f3f"/><text x="970" y="449" font-size="13" fill="#fff" text-anchor="middle">通过</text>
+  <rect x="1008" y="428" width="60" height="32" rx="6" fill="#8a4b2a"/><text x="1038" y="449" font-size="13" fill="#fff" text-anchor="middle">驳回</text>
+  <rect x="1076" y="428" width="60" height="32" rx="6" fill="#5a6a85"/><text x="1106" y="449" font-size="13" fill="#fff" text-anchor="middle">升级</text>
+  <!-- row 5 -->
+  <rect x="28" y="504" width="1144" height="86" rx="8" fill="#ffffff" stroke="#e3e7ee"/>
+  <rect x="44" y="526" width="120" height="30" rx="15" fill="#eef4ff"/>
+  <text x="104" y="546" font-size="14" fill="#2a5db0" text-anchor="middle">数据导出</text>
+  <text x="230" y="541" font-size="15" fill="#1a1a1a">会员活跃度字段导出 · 用途「季度分析」（示例）</text>
+  <text x="230" y="566" font-size="13" fill="#8a93a3">必填：导出用途 / 字段清单 / 使用期限 ｜ 脱敏：已勾选</text>
+  <text x="560" y="546" font-size="14" fill="#4a5568">苏芮（数据）</text>
+  <text x="680" y="546" font-size="14" fill="#4a5568">今日 11:02</text>
+  <rect x="806" y="526" width="96" height="30" rx="15" fill="#eef1f8"/>
+  <text x="854" y="546" font-size="13" fill="#4a5568" text-anchor="middle">剩 1h58m</text>
+  <rect x="940" y="524" width="60" height="32" rx="6" fill="#2f6f3f"/><text x="970" y="545" font-size="13" fill="#fff" text-anchor="middle">通过</text>
+  <rect x="1008" y="524" width="60" height="32" rx="6" fill="#8a4b2a"/><text x="1038" y="545" font-size="13" fill="#fff" text-anchor="middle">驳回</text>
+  <rect x="1076" y="524" width="60" height="32" rx="6" fill="#5a6a85"/><text x="1106" y="545" font-size="13" fill="#fff" text-anchor="middle">升级</text>
+  <text x="28" y="630" font-size="13" fill="#8a93a3">线框示意图 · 全部数据为虚构示例值</text>
+  <text x="1172" y="630" font-size="13" fill="#8a93a3" text-anchor="end">排序：先到期先办</text>
+</svg>

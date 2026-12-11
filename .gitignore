@@ -1,0 +1,4 @@
+slides_png/
+__pycache__/
+*.pyc
+precheck_bak/

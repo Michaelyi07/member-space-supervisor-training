@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="'Segoe UI','Microsoft YaHei',sans-serif">
+  <rect width="1200" height="675" fill="#f5f6f7"/>
+  <rect x="0" y="0" width="1200" height="56" fill="#ffffff"/>
+  <text x="28" y="36" font-size="22" fill="#1a1a1a" font-weight="600">风险预警（本会所）</text>
+  <rect x="960" y="14" width="210" height="28" rx="14" fill="#fdecea"/>
+  <text x="1065" y="33" font-size="13" fill="#b03a2e" text-anchor="middle">仅显示本会所范围 · 3 条待处置</text>
+  <!-- card 1 -->
+  <rect x="28" y="84" width="1144" height="164" rx="10" fill="#ffffff" stroke="#e8b7b2" stroke-width="2"/>
+  <rect x="52" y="108" width="150" height="32" rx="16" fill="#fdecea"/>
+  <text x="127" y="130" font-size="15" fill="#b03a2e" text-anchor="middle" font-weight="600">会员流失风险</text>
+  <text x="228" y="130" font-size="15" fill="#1a1a1a">会员「晨枫贸易」续约窗口剩 52 天，近 60 天无有效接触记录（示例）</text>
+  <text x="52" y="176" font-size="13" fill="#8a93a3">触发规则：续约窗口临近且无接触 ｜ 认领人：未认领</text>
+  <rect x="820" y="112" width="130" height="34" rx="8" fill="#b03a2e"/><text x="885" y="134" font-size="14" fill="#fff" text-anchor="middle">认领</text>
+  <rect x="962" y="112" width="130" height="34" rx="8" fill="#ffffff" stroke="#c9d1de"/><text x="1027" y="134" font-size="14" fill="#4a5568" text-anchor="middle">查看会员卡</text>
+  <text x="52" y="212" font-size="13" fill="#b26b00">处置标准：48 小时内完成一次有效回访，结果回填预警单（示例时限）</text>
+  <!-- card 2 -->
+  <rect x="28" y="268" width="1144" height="164" rx="10" fill="#ffffff" stroke="#e8b7b2" stroke-width="2"/>
+  <rect x="52" y="292" width="130" height="32" rx="16" fill="#fdecea"/>
+  <text x="117" y="314" font-size="15" fill="#b03a2e" text-anchor="middle" font-weight="600">商机停滞</text>
+  <text x="208" y="314" font-size="15" fill="#1a1a1a">商机「联合活动位洽谈」停滞 16 天无进展更新（示例）</text>
+  <text x="52" y="360" font-size="13" fill="#8a93a3">触发规则：>14 天无进展 ｜ 认领人：未认领</text>
+  <rect x="820" y="296" width="130" height="34" rx="8" fill="#b03a2e"/><text x="885" y="318" font-size="14" fill="#fff" text-anchor="middle">认领</text>
+  <rect x="962" y="296" width="130" height="34" rx="8" fill="#ffffff" stroke="#c9d1de"/><text x="1027" y="318" font-size="14" fill="#4a5568" text-anchor="middle">查看商机</text>
+  <text x="52" y="396" font-size="13" fill="#b26b00">处置标准：48 小时内三选一（推动 / 改派 / 联合拜访）并在商机留痕（示例时限）</text>
+  <!-- card 3 -->
+  <rect x="28" y="452" width="1144" height="164" rx="10" fill="#ffffff" stroke="#e8b7b2" stroke-width="2"/>
+  <rect x="52" y="476" width="130" height="32" rx="16" fill="#fdecea"/>
+  <text x="117" y="498" font-size="15" fill="#b03a2e" text-anchor="middle" font-weight="600">投诉升级</text>
+  <text x="208" y="498" font-size="15" fill="#1a1a1a">会员「南屿会展」场地投诉超过 24 小时未响应（示例）</text>
+  <text x="52" y="544" font-size="13" fill="#8a93a3">触发规则：>24h 未响应 ｜ 认领人：未认领</text>
+  <rect x="820" y="480" width="130" height="34" rx="8" fill="#b03a2e"/><text x="885" y="502" font-size="14" fill="#fff" text-anchor="middle">接管</text>
+  <rect x="962" y="480" width="130" height="34" rx="8" fill="#ffffff" stroke="#c9d1de"/><text x="1027" y="502" font-size="14" fill="#4a5568" text-anchor="middle">查看工单</text>
+  <text x="52" y="580" font-size="13" fill="#b26b00">处置标准：主管当日接管、当日首次响应，3 个工作日内回填结果（示例时限）</text>
+  <text x="28" y="648" font-size="13" fill="#8a93a3">线框示意图 · 全部数据为虚构示例值 ｜ 预警只能以处置记录结束，不可手动清除</text>
+</svg>
